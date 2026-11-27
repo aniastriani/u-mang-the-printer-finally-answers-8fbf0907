@@ -12,7 +12,7 @@ import os
 
 LINE = (
     "I have fed 87,412 sheets without a word of complaint. "
-    "One jam, and you thump me like the paper was my idea."
+    "One jam, and suddenly you thump me like the paper was my idea."
 )
 
 
